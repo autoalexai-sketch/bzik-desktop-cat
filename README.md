@@ -1,0 +1,48 @@
+# Bzik
+
+A strict tuxedo cat for your Windows desktop. He runs after the mouse, taps his paws while you type, and after an hour of work calls you for a break.
+
+![Bzik runs, taps, naps and calls a break](media/bzik.gif)
+
+[Watch the video with sound](media/bzik-demo.mp4) (an animation, not a screen recording) · [По-русски](README.ru.md)
+
+## Install
+
+Windows 10 or 11. Nothing else to download: the C# compiler comes with Windows.
+
+1. Click **Code > Download ZIP** and extract the whole archive.
+2. Double-click `build.bat`. It builds `Bzik.exe` and starts the cat.
+3. From then on, just open `Bzik.exe`.
+
+Windows may warn you because the program is not signed. Do not run it as administrator: Bzik does not need it.
+
+To uninstall, choose **Exit** in his menu and delete the folder.
+
+## What he does
+
+- **Runs** after the mouse and sits beside it, never on top of what you click.
+- **Taps** his paws when you type or click. He keeps his own rhythm, so fast typing gets fewer taps than keys.
+- **Naps** when the mouse and keyboard are quiet.
+- **Calls you for a break** after 60 minutes of work. Five minutes away from the computer count as a break. Keep working and he comes back in 10 minutes. During presentations and full-screen video he waits.
+
+Right-click his icon near the clock (sometimes under the `^` arrow) to hide him, turn off sound, tapping or reminders, or test the call.
+
+## Privacy
+
+Bzik never goes online, writes nothing to disk or the registry, and does not hook the keyboard. He asks Windows only one thing: when the mouse or keyboard was last used. That cannot reveal which key was pressed.
+
+## Settings
+
+Size, speed, times, phrases and language are at the top of `Bzik.cs`. Change them and run `build.bat` again. The language follows Windows: Russian on Russian Windows, English everywhere else.
+
+## Known limits
+
+- Holding a key may cause a second tap when you let go. The mouse wheel counts too.
+- Reading or watching something in a window for five minutes without touching the mouse looks like a break to him.
+- This version was tested under Wine, an earlier one on a Windows computer. Setups with several monitors of different scale are untested.
+
+## Credits and license
+
+Made by Oleksandr Latyntsev with AI: the code, sounds and animation were written by Claude, and the cat was drawn with Muse Image. Inspired by [Cat Cursor](https://github.com/brocketdesign/cat-cursor); no code, art or sounds were taken from it. Details are in [ATTRIBUTION.md](ATTRIBUTION.md).
+
+The code and sounds are under the [MIT license](LICENSE). The pictures, the video, the name Bzik and the character are **not** open-licensed: you may run the program, but please do not reuse the cat in your own projects.
