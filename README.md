@@ -8,6 +8,8 @@ A strict tuxedo cat for your Windows desktop. He runs after the mouse, taps his 
 
 ## Install
 
+[Download the Windows source ZIP](https://github.com/autoalexai-sketch/bzik-desktop-cat/archive/refs/heads/main.zip) · Free to run. The ZIP contains source files, not a prebuilt EXE.
+
 Windows 10 or 11. Nothing else to download: the C# compiler comes with Windows.
 
 1. Click **Code > Download ZIP** and extract the whole archive.
@@ -29,7 +31,7 @@ Right-click his icon near the clock (sometimes under the `^` arrow) to hide him,
 
 ## Privacy
 
-Bzik never goes online, writes nothing to disk or the registry, and does not hook the keyboard. He asks Windows only one thing: when the mouse or keyboard was last used. That cannot reveal which key was pressed.
+Bzik never goes online, writes nothing to disk or the registry, and does not hook the keyboard. He uses the cursor position to follow the mouse and the time of the last input to animate his paws. Neither tells him which key you pressed.
 
 ## Settings
 
@@ -46,3 +48,8 @@ Size, speed, times, phrases and language are at the top of `Bzik.cs`. Change the
 Made by Oleksandr Latyntsev with AI: the code, sounds and animation were written by Claude, and the cat was drawn with Muse Image. Inspired by [Cat Cursor](https://github.com/brocketdesign/cat-cursor); no code, art or sounds were taken from it. Details are in [ATTRIBUTION.md](ATTRIBUTION.md).
 
 The code and sounds are under the [MIT license](LICENSE). The pictures, the video, the name Bzik and the character are **not** open-licensed: you may run the program, but please do not reuse the cat in your own projects.
+
+
+## Follow Bzik
+
+[AutoAlex AI · Instagram](https://www.instagram.com/autoalexai/) · [Oleksandr Latyntsev · LinkedIn](https://www.linkedin.com/in/oleksandr-latyntsev-462422409/)
