@@ -39,7 +39,7 @@ Size, speed, times, phrases and language are at the top of `Bzik.cs`. Change the
 
 - Holding a key may cause a second tap when you let go. The mouse wheel counts too.
 - Reading or watching something in a window for five minutes without touching the mouse looks like a break to him.
-- This version was tested under Wine, an earlier one on a Windows computer. Setups with several monitors of different scale are untested.
+- Tested on one Windows computer and under Wine. Setups with several monitors of different scale are untested.
 
 ## Credits and license
 
