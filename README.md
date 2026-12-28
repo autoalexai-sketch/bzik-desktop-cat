@@ -2,9 +2,9 @@
 
 A strict tuxedo cat for your Windows desktop. He runs after the mouse, taps his paws while you type, and after an hour of work calls you for a break.
 
-![Bzik runs, taps, naps and calls a break](media/bzik.gif)
+![Bzik, Bzik Climber, Knot and Star run, tap, nap and call a break](media/bzik.gif)
 
-[Watch the video with sound](media/bzik-demo.mp4) (an animation, not a screen recording) · [По-русски](README.ru.md)
+[Watch the video with sound](media/bzik-demo.mp4) (an animation, not a screen recording: the program shows one character at a time, the one you pick) · [По-русски](README.ru.md)
 
 ## Install
 

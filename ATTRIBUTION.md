@@ -18,7 +18,7 @@ Two names are easy to mix up here. *Bzik* is the cat. *Bzik (AI assistant)* is a
 | Animation of these three | Bzik (AI assistant), `tools/make_public_friends.py`; shadows, transparency and blinking corrected by Claude, `tools/polish_friends.py` | only the pictures above | the correction step checked; the first script needs the source sheets, which are not in this repository |
 | `friends/*/*.wav`: knocking, snoring | Bzik (AI assistant) | computed by `tools/friend_sounds.py`, no recordings or sound libraries | checked: the code reproduces all nine files sample for sample |
 | Names Star and Knot | Oleksandr Latyntsev | his choice | checked |
-| `media/` | Claude | an animation, not a screen recording: the cat, sound and background of this project, Inter typeface (SIL OFL) | checked |
+| `media/` | Claude | an animation, not a screen recording: the characters, sounds and background of this project, Inter typeface (SIL OFL) | checked |
 
 ## How the pictures were made
 
