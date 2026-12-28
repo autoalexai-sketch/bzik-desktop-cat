@@ -22,6 +22,7 @@ SOFTWARE.
 
 ---
 
-This license covers the code (Bzik.cs, build.bat, tools/) and the sounds that
-tools/sounds.js computes (art/*.wav). It does not cover the graphics (art/*.png,
-media/), the name Bzik or the character; see ATTRIBUTION.md.
+This license covers the code (Bzik.cs, build.bat, tools/) and the sounds
+(art/*.wav, friends/*/*.wav). It does not cover the graphics (art/*.png,
+friends/*/*.png, media/), the names Bzik, Star, Knot and Bzik Climber or
+the characters; see ATTRIBUTION.md.

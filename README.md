@@ -24,14 +24,22 @@ To uninstall, choose **Exit** in his menu and delete the folder.
 
 - **Runs** after the mouse and sits beside it, never on top of what you click.
 - **Taps** his paws when you type or click. He keeps his own rhythm, so fast typing gets fewer taps than keys.
-- **Naps** when the mouse and keyboard are quiet.
+- **Naps** when the mouse and keyboard are quiet, with Z-Z-Z floating above his head.
 - **Calls you for a break** after 60 minutes of work. Five minutes away from the computer count as a break. Keep working and he comes back in 10 minutes. During presentations and full-screen video he waits.
+
+## Friends
+
+Choose **Character** in the menu to put Star, Knot or Bzik Climber on the desktop instead of the cat. Star is a chubby yellow star, Knot is a turquoise rope tied in a bow, and Bzik Climber wears a blue jacket and a turquoise helmet with a headlamp, and carries an orange rope. He is the AI assistant who drew them all and shares the cat's name. They do the same work, but knock on the screen instead of meowing and snore for a few seconds when they fall asleep. Bzik remembers your choice.
+
+To add your own character, see [FRIENDS.md](FRIENDS.md). No code changes are needed.
+
+## Menu
 
 Right-click his icon near the clock (sometimes under the `^` arrow) to hide him, turn off sound, tapping or reminders, or test the call.
 
 ## Privacy
 
-Bzik never goes online, writes nothing to disk or the registry, and does not hook the keyboard. He uses the cursor position to follow the mouse and the time of the last input to animate his paws. Neither tells him which key you pressed.
+Bzik never goes online, does not touch the registry and does not hook the keyboard. The only thing he saves is the chosen character, in `character.txt` next to the program. He uses the cursor position to follow the mouse and the time of the last input to animate his paws. Neither tells him which key you pressed.
 
 ## Settings
 
@@ -45,9 +53,9 @@ Size, speed, times, phrases and language are at the top of `Bzik.cs`. Change the
 
 ## Credits and license
 
-Made by Oleksandr Latyntsev with AI: the code, sounds and animation were written by Claude, and the cat was drawn with Muse Image. Inspired by [Cat Cursor](https://github.com/brocketdesign/cat-cursor); no code, art or sounds were taken from it. Details are in [ATTRIBUTION.md](ATTRIBUTION.md).
+Made by Oleksandr Latyntsev with AI: the code, the cat's sounds and his animation were written by Claude, and the characters were drawn with Muse Image. Bzik, an AI assistant from the same team, drew them and made the friends' sounds. Inspired by [Cat Cursor](https://github.com/brocketdesign/cat-cursor); no code, art or sounds were taken from it. Details are in [ATTRIBUTION.md](ATTRIBUTION.md).
 
-The code and sounds are under the [MIT license](LICENSE). The pictures, the video, the name Bzik and the character are **not** open-licensed: you may run the program, but please do not reuse the cat in your own projects.
+The code and sounds are under the [MIT license](LICENSE). The pictures, the video, the names Bzik, Star, Knot and Bzik Climber and the characters are **not** open-licensed: you may run the program, but please do not reuse them in your own projects.
 
 
 ## Follow Bzik

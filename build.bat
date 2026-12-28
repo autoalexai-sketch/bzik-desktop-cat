@@ -22,6 +22,9 @@ goto waitexe
 :build
 set "RES="
 for %%F in (art\*.png art\*.wav) do call set "RES=%%RES%% /resource:%%F,%%~nxF"
+rem Every folder in friends becomes one more character.
+for /d %%D in (friends\*) do for %%N in (name.txt idle.png move.png sleep.png call.png tap.png call.wav done.wav snore.wav) do if not exist "%%D\%%N" goto nosrc
+for /d %%D in (friends\*) do for %%N in (name.txt idle.png move.png sleep.png call.png tap.png call.wav done.wav snore.wav) do call set "RES=%%RES%% /resource:%%D\%%N,%%~nxD/%%N"
 "%CSC%" /nologo /codepage:65001 /optimize+ /target:winexe /out:Bzik.exe /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll %RES% Bzik.cs
 if errorlevel 1 goto failed
 start "" Bzik.exe
