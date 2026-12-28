@@ -1,6 +1,8 @@
-# Bzik
+<img src="media/bzik-logo-friends.jpg" alt="Bzik & Friends" width="144" align="right">
 
-A strict tuxedo cat for your Windows desktop. He runs after the mouse, taps his paws while you type, and after an hour of work calls you for a break.
+# Bzik & Friends
+
+Choose one desktop companion for Windows. Bzik the cat, Star, Knot and Bzik Climber chase your cursor, tap along as you type and remind you to take a break after an hour. Switch characters from the tray menu.
 
 ![Bzik, Bzik Climber, Knot and Star run, tap, nap and call a break](media/bzik.gif)
 
@@ -8,7 +10,7 @@ A strict tuxedo cat for your Windows desktop. He runs after the mouse, taps his 
 
 ## Install
 
-[Download the Windows source ZIP](https://github.com/autoalexai-sketch/bzik-desktop-cat/archive/refs/heads/main.zip) · Free to run. The ZIP contains source files, not a prebuilt EXE.
+[Download the Windows source ZIP](https://github.com/autoalexai-sketch/bzik-desktop-cat/archive/refs/heads/main.zip) · [Latest release](https://github.com/autoalexai-sketch/bzik-desktop-cat/releases/latest) · Free to run. The ZIP contains source files, not a prebuilt EXE.
 
 Windows 10 or 11. Nothing else to download: the C# compiler comes with Windows.
 

@@ -1,8 +1,10 @@
-# Бзик
+<img src="media/bzik-logo-friends.jpg" alt="Bzik & Friends" width="144" align="right">
 
-Строгий чёрно-белый кот для рабочего стола Windows. Бегает за мышью, стучит лапками, когда вы печатаете, а через час работы зовёт на перерыв.
+# Bzik & Friends
 
-[Скачать ZIP с исходным кодом для Windows 10 и 11](https://github.com/autoalexai-sketch/bzik-desktop-cat/archive/refs/heads/main.zip) · [English](README.md)
+Выберите одного из четырёх друзей для рабочего стола Windows. Кот Бзик, Звёздочка, Узелок и Бзик-альпинист бегают за курсором, стучат лапками или ручками и через час напоминают о перерыве. Менять персонажа можно через меню у часов.
+
+[Скачать ZIP с исходным кодом для Windows 10 и 11](https://github.com/autoalexai-sketch/bzik-desktop-cat/archive/refs/heads/main.zip) · [Последний релиз](https://github.com/autoalexai-sketch/bzik-desktop-cat/releases/latest) · [English](README.md)
 
 **Запуск.** Готового EXE в архиве нет. Распакуйте архив целиком и дважды щёлкните `build.bat`. Он соберёт `Bzik.exe` и запустит кота. Дальше открывайте сразу `Bzik.exe`. Права администратора не нужны.
 
