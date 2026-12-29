@@ -14,9 +14,10 @@ Choose one desktop companion for Windows. Bzik the cat, Star, Knot and Bzik Clim
 
 Windows 10 or 11. Nothing else to download: the C# compiler comes with Windows.
 
-1. Click **Code > Download ZIP** and extract the whole archive.
-2. Double-click `build.bat`. It builds `Bzik.exe` and starts the cat.
-3. From then on, just open `Bzik.exe`.
+1. Use the ZIP link above and choose **Extract all** in Windows.
+2. Open the extracted folder and double-click **START.bat** (shown as **START** if Windows hides extensions). The first run builds Bzik locally. Later runs open the existing app.
+
+Already running? Use the cat icon by the clock. For an update, exit Bzik and extract the new ZIP into a fresh folder. After source edits, run `build.bat` to rebuild.
 
 Windows may warn you because the program is not signed. Do not run it as administrator: Bzik does not need it.
 
